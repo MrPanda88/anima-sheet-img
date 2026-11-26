@@ -15,3 +15,9 @@ Images d'une fiche de personnage Roll20 personnalisée pour Anima Beyond Fantasy
   Dessins originaux, libres d'utilisation (licence CC0).
 
 Les noms et les fichiers sont produits par l'export de la fiche (`node build.mjs --roll20 --img-base …`, dossier `export/img/`).
+
+## Style de la table Roll20
+
+`stylus/anima-roll20.user.css` : style utilisateur (extension Stylus) qui habille la table Roll20 aux couleurs de la
+fiche, sans toucher à la fiche ni aux cartes du chat. Installation et réglages : `stylus/README.md`. Lien d'installation :
+`https://cdn.jsdelivr.net/gh/MrPanda88/anima-sheet-img@main/stylus/anima-roll20.user.css`.
