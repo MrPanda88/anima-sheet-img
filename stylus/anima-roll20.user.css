@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Anima Exxet : table Roll20
 @namespace      anima-exxet
-@version        0.3.2
+@version        0.3.3
 @description    Habille la table Roll20 (chat, barres, fenêtres) aux couleurs de la fiche Anima Exxet, sans toucher à la fiche ni aux cartes du chat. Le mode clair / sombre suit celui de Roll20.
 @license        Usage privé
 @homepageURL    https://github.com/MrPanda88/anima-sheet-img/tree/main/stylus
@@ -1596,6 +1596,10 @@ html:is(.dark, :not(.dark)) > body {
   --vtt-toolbar-active-selection-bg: var(--r20x-survol);  --vtt-toolbar-active-selection-color: var(--r20x-accent);
   --vtt-tooltip-bg: var(--r20x-clair);  --vtt-tooltip-color: var(--r20x-encre);
 }
+
+/* fond autour de la carte quadrillée (#editor-wrapper ; Roll20 : blanc en clair, rgb(41, 43, 48) en sombre) : la page de la forme
+   un peu teintée d'encre, moins blanche en clair, plus sombre en nuit (≈ #24201b en Exxet sombre) */
+#editor-wrapper { background-color: color-mix(in srgb, var(--r20x-encre) 8%, var(--r20x-page)) !important; }
 
 /* ---------- 2. barre latérale (chat, journal…) ---------- */
 /* fond de la barre = la barre sombre : quand on élargit la barre latérale, Roll20 laisse la barre d'onglets et la saisie du chat à
