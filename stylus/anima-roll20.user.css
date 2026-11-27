@@ -1,20 +1,20 @@
 /* ==UserStyle==
 @name           Anima Exxet : table Roll20
 @namespace      anima-exxet
-@version        0.3.3
+@version        0.3.4
 @description    Habille la table Roll20 (chat, barres, fenêtres) aux couleurs de la fiche Anima Exxet, sans toucher à la fiche ni aux cartes du chat. Le mode clair / sombre suit celui de Roll20.
 @license        Usage privé
 @homepageURL    https://github.com/MrPanda88/anima-sheet-img/tree/main/stylus
 @updateURL      https://cdn.jsdelivr.net/gh/MrPanda88/anima-sheet-img@main/stylus/anima-roll20.user.css
 @preprocessor   default
 @var select r20x-choix-forme  "Forme"  ["exxet:Exxet*", "fiat:Fiat", "sumi:Sumi"]
-@var select r20x-choix-accent "Accent" ["base:Base*", "jade:Jade", "rubis:Rubis", "azur:Azur", "amethyste:Améthyste", "ambre:Ambre"]
+@var select r20x-choix-accent "Accent" ["base:Base*", "jade:Jade", "rubis:Rubis", "azur:Azur", "amethyste:Améthyste", "ambre:Ambre", "glace:Glace"]
 ==/UserStyle== */
 
 @-moz-document regexp("https://app\\.roll20\\.net/editor/?([?#].*)?") {
 
 /* ---------- jetons de la table (générés depuis theme/, ne pas modifier ici) ---------- */
-/* forme exxet : exxet / sombre */
+/* forme exxet : exxet / umbra */
 body {
   --r20x-page: #eceae6;
   --r20x-carte: #f2e4c2;
@@ -55,13 +55,13 @@ body {
   --r20x-surface: #f7f4ee;
 }
 html.dark > body {
-  --r20x-page: #17110d;
-  --r20x-carte: #2b2119;
-  --r20x-clair: #33261b;
-  --r20x-champ: rgba(0, 0, 0, .32);
-  --r20x-champ-actif: #1d150f;
-  --r20x-encre: #eadcbc;
-  --r20x-encre-2: #b8a37f;
+  --r20x-page: #0e0d0b;
+  --r20x-carte: #161411;
+  --r20x-clair: #1d1a16;
+  --r20x-champ: rgba(0, 0, 0, .4);
+  --r20x-champ-actif: #13110f;
+  --r20x-encre: #ece5d9;
+  --r20x-encre-2: #a59a8b;
   --r20x-accent: #d6977e;
   --r20x-accent-2: #d9a089;
   --r20x-plein: #9c3a22;
@@ -71,11 +71,11 @@ html.dark > body {
   --r20x-dorure: #c9a352;
   --r20x-filet: rgba(214, 180, 110, .22);
   --r20x-champ-bord: rgba(214, 180, 110, .35);
-  --r20x-onglet: #2a1610;
-  --r20x-onglet-survol: #3d2016;
+  --r20x-onglet: #131110;
+  --r20x-onglet-survol: #221e19;
   --r20x-onglet-texte: #f1dfb4;
-  --r20x-encadre: #3b2d21;
-  --r20x-encadre-bord: rgba(201, 163, 82, .38);
+  --r20x-encadre: #1a1815;
+  --r20x-encadre-bord: rgba(201, 163, 82, .30);
   --r20x-ombre: rgba(0, 0, 0, .55);
   --r20x-survol: color-mix(in srgb, #b8913f 12%, transparent);
   --r20x-mal: #e38a76;
@@ -88,12 +88,12 @@ html.dark > body {
   --r20x-relief-plaque: inset 0 1px 0 rgba(255, 255, 255, .45), 0 1px 2px rgba(50, 25, 8, .3);
   --r20x-police: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --r20x-police-titre: Cinzel, serif;
-  --r20x-barre: #2a1610;
+  --r20x-barre: #131110;
   --r20x-barre-texte: #f1dfb4;
-  --r20x-barre-survol: #3d2016;
-  --r20x-surface: #2b2119;
+  --r20x-barre-survol: #221e19;
+  --r20x-surface: #161411;
 }
-/* forme fiat : fiatlux / fiatnox */
+/* forme fiat : fiatlux / fiatumbra */
 @container style(--r20x-choix-forme: fiat) {
   body {
     --r20x-page: #f3efe8;
@@ -135,27 +135,27 @@ html.dark > body {
     --r20x-surface: #fbf8f3;
   }
   html.dark > body {
-    --r20x-page: #13110f;
-    --r20x-carte: #1c1915;
-    --r20x-clair: #24201b;
-    --r20x-champ: #191613;
-    --r20x-champ-actif: #2a251f;
+    --r20x-page: #0e0d0b;
+    --r20x-carte: #161411;
+    --r20x-clair: #1d1a16;
+    --r20x-champ: #13110f;
+    --r20x-champ-actif: #221e19;
     --r20x-encre: #ece5d9;
     --r20x-encre-2: #a59a8b;
-    --r20x-accent: #ec7466;
+    --r20x-accent: #ef7b6e;
     --r20x-accent-2: #f39488;
     --r20x-plein: #b3261e;
     --r20x-sur-plein: #ffffff;
     --r20x-or: #c9a352;
     --r20x-or-clair: #d9bf7f;
     --r20x-dorure: #c9a352;
-    --r20x-filet: #2f2a24;
-    --r20x-champ-bord: #38312a;
+    --r20x-filet: #29251f;
+    --r20x-champ-bord: #322c25;
     --r20x-onglet: transparent;
     --r20x-onglet-survol: rgba(255, 255, 255, .06);
     --r20x-onglet-texte: #d8cdbd;
-    --r20x-encadre: #1f1c18;
-    --r20x-encadre-bord: #2f2a24;
+    --r20x-encadre: #181613;
+    --r20x-encadre-bord: #29251f;
     --r20x-ombre: rgba(0, 0, 0, .55);
     --r20x-survol: color-mix(in srgb, #c9a352 12%, transparent);
     --r20x-mal: #e38a76;
@@ -168,13 +168,13 @@ html.dark > body {
     --r20x-relief-plaque: inset 0 1px 0 rgba(255, 255, 255, .45), 0 1px 2px rgba(50, 25, 8, .3);
     --r20x-police: "Alegreya Sans", "Source Sans 3", sans-serif;
     --r20x-police-titre: "Marcellus", serif;
-    --r20x-barre: #0b0a08;
+    --r20x-barre: #070605;
     --r20x-barre-texte: #d8cdbd;
     --r20x-barre-survol: rgba(255, 255, 255, .06);
-    --r20x-surface: #1c1915;
+    --r20x-surface: #161411;
   }
 }
-/* forme sumi : sumi / suminox */
+/* forme sumi : sumi / sumiumbra */
 @container style(--r20x-choix-forme: sumi) {
   body {
     --r20x-page: #f3efe6;
@@ -186,7 +186,7 @@ html.dark > body {
     --r20x-encre-2: #5b554c;
     --r20x-accent: #c0301c;
     --r20x-accent-2: #a82816;
-    --r20x-plein: #c0301c;
+    --r20x-plein: #9e3a2b;
     --r20x-sur-plein: #fdfbf6;
     --r20x-or: #1a1714;
     --r20x-or-clair: #3a352f;
@@ -216,26 +216,26 @@ html.dark > body {
     --r20x-surface: #f8f5ee;
   }
   html.dark > body {
-    --r20x-page: #141210;
-    --r20x-carte: #1c1a17;
-    --r20x-clair: #25221e;
+    --r20x-page: #0e0d0b;
+    --r20x-carte: #161412;
+    --r20x-clair: #1e1b18;
     --r20x-champ: rgba(236, 230, 218, .07);
-    --r20x-champ-actif: #2c2924;
+    --r20x-champ-actif: #25221e;
     --r20x-encre: #ece6da;
     --r20x-encre-2: #a39b8d;
     --r20x-accent: #f06a55;
     --r20x-accent-2: #f58573;
-    --r20x-plein: #c0301c;
+    --r20x-plein: #8c3a2e;
     --r20x-sur-plein: #fdfbf6;
     --r20x-or: #ece6da;
     --r20x-or-clair: #cfc8ba;
     --r20x-dorure: #ece6da;
     --r20x-filet: rgba(236, 230, 218, .16);
     --r20x-champ-bord: rgba(236, 230, 218, .5);
-    --r20x-onglet: #2e2a25;
-    --r20x-onglet-survol: #45403a;
+    --r20x-onglet: #27231f;
+    --r20x-onglet-survol: #3d3833;
     --r20x-onglet-texte: #ece6da;
-    --r20x-encadre: #1c1a17;
+    --r20x-encadre: #161412;
     --r20x-encadre-bord: transparent;
     --r20x-ombre: rgba(0, 0, 0, .5);
     --r20x-survol: rgba(240, 106, 85, .10);
@@ -249,10 +249,10 @@ html.dark > body {
     --r20x-relief-plaque: none;
     --r20x-police: "Zen Kaku Gothic New", "Source Sans 3", sans-serif;
     --r20x-police-titre: "Shippori Mincho", "IM Fell English", serif;
-    --r20x-barre: #2e2a25;
+    --r20x-barre: #27231f;
     --r20x-barre-texte: #ece6da;
-    --r20x-barre-survol: #45403a;
-    --r20x-surface: #1c1a17;
+    --r20x-barre-survol: #3d3833;
+    --r20x-surface: #161412;
   }
 }
 @container style(--r20x-choix-accent: jade) {
@@ -261,7 +261,7 @@ html.dark > body {
 }
 @container style(--r20x-choix-accent: rubis) {
   body { --r20x-accent: #a3212f; --r20x-accent-2: #c0344a; --r20x-plein: #a3212f; }
-  html.dark > body { --r20x-accent: #f08a8a; --r20x-accent-2: #f5a6a6; --r20x-plein: #8f2233; }
+  html.dark > body { --r20x-accent: #ef7078; --r20x-accent-2: #f48a90; --r20x-plein: #8f2233; }
 }
 @container style(--r20x-choix-accent: azur) {
   body { --r20x-accent: #1b5fa8; --r20x-accent-2: #2a78c8; --r20x-plein: #1b5fa8; }
@@ -274,6 +274,10 @@ html.dark > body {
 @container style(--r20x-choix-accent: ambre) {
   body { --r20x-accent: #8f5a0a; --r20x-accent-2: #a86f12; --r20x-plein: #8f5a0a; }
   html.dark > body { --r20x-accent: #e6b062; --r20x-accent-2: #efc487; --r20x-plein: #8a5a12; }
+}
+@container style(--r20x-choix-accent: glace) {
+  body { --r20x-accent: #2e6688; --r20x-accent-2: #3b7aa0; --r20x-plein: #2e6688; }
+  html.dark > body { --r20x-accent: #c3e4ff; --r20x-accent-2: #dcefff; --r20x-plein: #2e6688; }
 }
 
 /* ---------- couleurs de Roll20 reconverties (générées depuis roll20-couleurs.json) ---------- */
