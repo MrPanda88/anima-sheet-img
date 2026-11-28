@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Anima Exxet : table Roll20
 @namespace      anima-exxet
-@version        0.3.4
+@version        0.3.5
 @description    Habille la table Roll20 (chat, barres, fenêtres) aux couleurs de la fiche Anima Exxet, sans toucher à la fiche ni aux cartes du chat. Le mode clair / sombre suit celui de Roll20.
 @license        Usage privé
 @homepageURL    https://github.com/MrPanda88/anima-sheet-img/tree/main/stylus
@@ -23,9 +23,9 @@ body {
   --r20x-champ-actif: #fffaf0;
   --r20x-encre: #2b2118;
   --r20x-encre-2: #6b5442;
-  --r20x-accent: #a3311f;
-  --r20x-accent-2: #c4472f;
-  --r20x-plein: #a3311f;
+  --r20x-accent: #a60301;
+  --r20x-accent-2: #c8100a;
+  --r20x-plein: #a60301;
   --r20x-sur-plein: #fff4dc;
   --r20x-or: #b8913f;
   --r20x-or-clair: #e3c77e;
@@ -62,9 +62,9 @@ html.dark > body {
   --r20x-champ-actif: #13110f;
   --r20x-encre: #ece5d9;
   --r20x-encre-2: #a59a8b;
-  --r20x-accent: #d6977e;
-  --r20x-accent-2: #d9a089;
-  --r20x-plein: #9c3a22;
+  --r20x-accent: #f4675a;
+  --r20x-accent-2: #f78a7f;
+  --r20x-plein: #8c0c07;
   --r20x-sur-plein: #fff4dc;
   --r20x-or: #b8913f;
   --r20x-or-clair: #e3c77e;
@@ -103,9 +103,9 @@ html.dark > body {
     --r20x-champ-actif: #ffffff;
     --r20x-encre: #1f1b17;
     --r20x-encre-2: #6b6156;
-    --r20x-accent: #b3261e;
-    --r20x-accent-2: #d23a2f;
-    --r20x-plein: #b3261e;
+    --r20x-accent: #a60301;
+    --r20x-accent-2: #c8100a;
+    --r20x-plein: #a60301;
     --r20x-sur-plein: #ffffff;
     --r20x-or: #c4a35e;
     --r20x-or-clair: #ead39a;
@@ -131,7 +131,7 @@ html.dark > body {
     --r20x-police-titre: "Marcellus", serif;
     --r20x-barre: #e6dfd3;
     --r20x-barre-texte: #1f1b17;
-    --r20x-barre-survol: color-mix(in srgb, #b3261e 10%, #e6dfd3);
+    --r20x-barre-survol: color-mix(in srgb, #a60301 10%, #e6dfd3);
     --r20x-surface: #fbf8f3;
   }
   html.dark > body {
@@ -142,9 +142,9 @@ html.dark > body {
     --r20x-champ-actif: #221e19;
     --r20x-encre: #ece5d9;
     --r20x-encre-2: #a59a8b;
-    --r20x-accent: #ef7b6e;
-    --r20x-accent-2: #f39488;
-    --r20x-plein: #b3261e;
+    --r20x-accent: #f4675a;
+    --r20x-accent-2: #f78a7f;
+    --r20x-plein: #8c0c07;
     --r20x-sur-plein: #ffffff;
     --r20x-or: #c9a352;
     --r20x-or-clair: #d9bf7f;
@@ -184,9 +184,9 @@ html.dark > body {
     --r20x-champ-actif: #fffdf8;
     --r20x-encre: #1a1714;
     --r20x-encre-2: #5b554c;
-    --r20x-accent: #c0301c;
-    --r20x-accent-2: #a82816;
-    --r20x-plein: #9e3a2b;
+    --r20x-accent: #a60301;
+    --r20x-accent-2: #c8100a;
+    --r20x-plein: #a60301;
     --r20x-sur-plein: #fdfbf6;
     --r20x-or: #1a1714;
     --r20x-or-clair: #3a352f;
@@ -223,9 +223,9 @@ html.dark > body {
     --r20x-champ-actif: #25221e;
     --r20x-encre: #ece6da;
     --r20x-encre-2: #a39b8d;
-    --r20x-accent: #f06a55;
-    --r20x-accent-2: #f58573;
-    --r20x-plein: #8c3a2e;
+    --r20x-accent: #f4675a;
+    --r20x-accent-2: #f78a7f;
+    --r20x-plein: #8c0c07;
     --r20x-sur-plein: #fdfbf6;
     --r20x-or: #ece6da;
     --r20x-or-clair: #cfc8ba;
